@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Monitor</title>
+    <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1314116453447784');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1314116453447784&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<script src="js/latest.js" data-utmify-prevent-subids="" async="" defer=""></script>
+
+<script>
+  window.pixelId = "68e97348d1b8828e2a158f50";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/intlTelInput.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background:url('images/348fc9806e32bba0fb4c42e799ddf880-e1753634170650.jpg') center center fixed;background-size:20%;background-repeat:repeat;display:flex;justify-content:center;align-items:top;padding:20px;color:#333}
+        .container{background:rgba(255,255,255,.9);border-radius:20px;padding:20px;max-width:716px;width:100%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+        .spy-icon{width:100px;height:100px;background:#25D366;border-radius:20px;margin:0 auto 30px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(37,211,102,.3)}
+        .spy-icon::before{content:"🕵️";font-size:50px;color:white}
+        .main-title{color:#333;font-size:24px;font-weight:bold;margin-bottom:30px;line-height:1.4}
+        .step{background:#25D366;color:white;padding:12px 20px;border-radius:25px;margin:15px 0 10px;font-weight:bold;font-size:16px}
+        .step-description{color:#555;font-size:14px;margin-bottom:20px;font-weight:500}
+        .whatsapp-label{color:#f00;font-weight:bold;font-size:18px;margin:30px 0 10px}
+        .number-info{color:#666;font-size:14px;margin-bottom:20px}
+        .input-container{position:relative;margin:20px 0}
+        .phone-input{width:100%;padding:15px 20px;border:2px solid #ddd;border-radius:25px;font-size:16px;outline:none;transition:border-color .3s,box-shadow .3s;padding-left:80px}
+        .phone-input:focus{border-color:#25D366;box-shadow:0 0 8px rgba(37,211,102,.2)}
+        .country-code{position:absolute;left:20px;top:50%;transform:translateY(-50%);color:#666;font-size:16px;pointer-events:none}
+        .reveal-btn{background:#25D366;color:white;border:none;padding:15px 30px;border-radius:25px;font-size:18px;font-weight:bold;cursor:pointer;margin-top:20px;transition:all .3s ease;box-shadow:0 5px 15px rgba(37,211,102,.3);width:100%;max-width:350px}
+        .reveal-btn:hover{background:#20b358;transform:translateY(-3px);box-shadow:0 8px 20px rgba(37,211,102,.4)}
+        .reveal-btn:active{transform:translateY(0);box-shadow:0 5px 15px rgba(37,211,102,.3)}
+        .loading{display:none;margin-top:30px}
+        .loading-bar{width:100%;height:8px;background:#f0f0f0;border-radius:4px;overflow:hidden}
+        .loading-progress{height:100%;background:linear-gradient(90deg,#25D366,#20b358);width:0%;border-radius:4px;transition:width .3s ease-out;animation:loading 2s ease-in-out infinite}
+        @keyframes loading{0%{width:0%}50%{width:70%}100%{width:100%}}
+        .result{display:none;margin-top:30px;padding:20px;background:#f8f9fa;border-radius:15px;border-left:4px solid #25D366;text-align:left}
+        .custom-modal-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);display:flex;justify-content:center;align-items:center;z-index:1000}
+        .custom-modal-content{background:white;padding:30px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.2);text-align:center;max-width:400px;width:90%;transform:scale(.9);opacity:0;animation:modalAppear .3s forwards ease-out}
+        @keyframes modalAppear{to{transform:scale(1);opacity:1}}
+        .custom-modal-content h3{color:#25D366;margin-bottom:15px;font-size:20px}
+        .custom-modal-content p{color:#555;margin-bottom:25px;font-size:16px;line-height:1.5}
+        .custom-modal-content button{background:#25D366;color:white;border:none;padding:12px 25px;border-radius:20px;font-size:16px;font-weight:bold;cursor:pointer;transition:background .3s,transform .2s}
+        .custom-modal-content button:hover{background:#20b358;transform:translateY(-1px)}
+        @media (max-width:600px){body{padding:10px}.container{padding:30px 20px;margin:10px}.main-title{font-size:20px}.reveal-btn{font-size:16px;padding:12px 25px}.custom-modal-content{padding:20px}.custom-modal-content h3{font-size:18px}.custom-modal-content p{font-size:14px}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="margin-bottom:15px;"><img src="images/logo.webp" width="150"><br></div>
+        <h1 class="main-title">In 5 Minutes We Will All Find Out</h1>
+        <div class="step">First Step</div>
+        <div class="step-description">ENTER THE NUMBER YOU WANT TO MONITOR.</div>
+        <div class="step">Second Step</div>
+        <div class="step-description">WE WAIT FOR THE CONVERSATIONS TO LOAD.</div>
+        <div class="step">Third Step</div>
+        <div class="step-description">ACCESS CONVERSATIONS IN PRIVATE MODE.</div>
+        <div class="whatsapp-label">WHATSAPP NUMBER 📱</div>
+        <div class="number-info">You do not need to enter the country code, just the number.</div>
+        <form id="consultaForm" action="" method="GET">
+            <div class="input-container text-center">
+                <input type="tel" style="width: 500px;" class="form-control input-numero mx-auto" id="numero" name="number" placeholder="Ingrese el número con código de área" required="">
+                <div id="phoneError" class="text-danger mt-2" style="display:none;">Por favor, ingrese un número válido.</div>
+            </div>
+            <div id="btnText"></div>
+            <div id="loadingSpinner"></div>
+            <div id="submitBtn"></div>
+            <div class="text-center">
+                <button type="submit" class="reveal-btn">✓ CLICK TO REVEAL CONVERSATIONS</button>
+            </div>
+        </form>
+    </div>
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/intlTelInput.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded',function(){
+            const input=document.querySelector("#numero");
+            const iti=window.intlTelInput(input,{
+                initialCountry:"auto",
+                separateDialCode:true,
+                autoPlaceholder:"aggressive",
+                preferredCountries:["br","us","pt","es","fr"],
+                utilsScript:"https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.13/js/utils.js",
+                geoIpLookup:function(callback){
+                    fetch('https://ipapi.co/json/')
+                        .then(response=>response.json())
+                        .then(data=>callback(data.country_code))
+                        .catch(()=>callback("br"));
+                }
+            });
+            document.getElementById("consultaForm").addEventListener("submit",function(event){
+                event.preventDefault();
+                const phoneError=document.getElementById("phoneError");
+                document.getElementById('btnText').style.display='none';
+                document.getElementById('loadingSpinner').style.display='inline-block';
+                document.getElementById('submitBtn').disabled=true;
+                if(!iti.isValidNumber()){
+                    alert('Por favor, ingrese un número válido.');
+                    phoneError.style.display="block";
+                    input.classList.add("is-invalid");
+                    document.getElementById('btnText').style.display='inline';
+                    document.getElementById('loadingSpinner').style.display='none';
+                    document.getElementById('submitBtn').disabled=false;
+                    return;
+                }
+                phoneError.style.display="none";
+                input.classList.remove("is-invalid");
+                const urlParams=new URLSearchParams(window.location.search);
+                const allParams=urlParams.toString();
+                const currentPath=window.location.pathname.replace(/\/$/,'').replace(/\/[^\/]*$/,'');
+                const numeroCompleto=iti.getNumber();
+                const numeroSemMais=numeroCompleto.startsWith("+")?numeroCompleto.substring(1):numeroCompleto;
+                const baseUrl=`${window.location.origin}${currentPath}/step2.php?number=`+numeroSemMais;
+                const finalUrl=allParams?`${baseUrl}?${allParams}`:baseUrl;
+                window.location.href=finalUrl;
+            });
+        });
+    </script>
+
+</body></html>
